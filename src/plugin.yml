@@ -1,0 +1,5 @@
+name: BigEnderChest
+version: 1.0.0
+main: winter.enderchest.BigEnderChest
+api-version: '26.2'
+description: Ender chests are double chest size (54 slots). Keeps the normal ender chest items.
